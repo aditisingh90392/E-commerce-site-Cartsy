@@ -1,0 +1,406 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    overflow-x: hiddens;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:Garamond;
+}
+/* Header */
+header{
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+    top: 0px;
+}
+.mynav1{
+    height: 5vh;
+    width: 100%;
+    background-color: black;
+    border: 1px solid grey;
+}
+.mynav1 p{
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+/* My nav1 ended here */
+.logo a{
+    text-decoration: none;
+}
+.logo a p{
+    color: white;
+    font-size: 32px;
+    margin-top: 20px;
+}
+.mynav2{
+    background-color: black;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid grey;
+}
+.mynav2left i { 
+    color: white;
+    font-size: 25px;
+    padding: 25px 25px;
+}
+.mynav2right i{
+    color: white;
+    font-size: 25px;
+    padding: 25px 25px ;
+}
+.mynav2 i:hover{
+    color: grey;
+}
+/* nav2 ended */
+.mynav3{
+    height: 10vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content:space-evenly;
+}
+.mynav3 a{
+    text-decoration: none;
+    color: white;
+    margin-top: 25px;
+    font-size:20px;
+}
+.mynav3 a:hover{
+    color: grey;
+    text-decoration: overline;
+}
+/* nav3 ended */
+    section {
+    padding-top: 14vh;
+    scroll-margin-top: 14vh;
+}
+/* Section-1 started */
+.outer1{
+    height: 40vh;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    margin-top: 15%;
+    gap:20px;
+}
+.outer1 .inner1{
+    height: 70%;
+    width: 70%;
+    margin-right:2%;
+    margin-left: 2%;
+    border-radius: 50%;
+    border: 1px solid grey;
+    box-shadow: 2px 2px;
+}
+ .outer1 .inner1:hover{
+    height: 72%;
+    width: 72%;
+    cursor: pointer;
+}
+ .outer1 .inner1 img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+ .outer1 .inner1 p{
+    text-align: center;
+    font-size: 20px;
+}
+.inner1 p{
+    color: black;
+    text-align: center;
+}
+.inner1 p:hover{
+    text-decoration: underline;
+}
+.inner1 p p:hover{
+    text-decoration: underline;
+}
+/* slider */
+.slider {
+    margin-top: 7%;
+    height:70vh;
+    width: 400%;
+    overflow: hidden;
+    display: flex;
+    animation: slider 20s infinite ease-in-out;
+} 
+.slider .innerslider{
+    height: 100%;
+    width: 20%;
+    margin-left: 2.5%;   
+}
+.slider .innerslider img{
+    height: 100%;
+    width: 100%;
+    border: 1px solid grey;
+    border-radius: 10%;
+}
+@keyframes slider{
+    0%{
+        transform: translateX(0px);
+    }
+    25%{
+        transform: translateX(-25px);
+    }
+    50%{
+    transform: translateX(-50%);
+    }
+    75%{
+        transform: translateX(-75%);
+    }
+    100%{
+transform: translateX(0px);
+    }
+}
+/* section-2 (celebrity-closet)started */
+#celebrity-closet .celebrity-closet_text{
+    height: 10vh;
+    width: 40%;
+    margin-bottom: 20px;
+}
+#celebrity-closet .celebrity-closet_text p{
+    font-size: 40px;
+    margin-left: 10%;
+}
+#celebrity-closet .celebrity-closet_text:hover{
+    text-decoration: underline;
+}
+#celebrity-closet .outercelebrity-closet{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    margin-bottom: 10%;
+}
+
+.innercelebrity-closet{
+    height: 100%;
+    width: 20%;
+    margin-left:5%;
+    border: 2px solid black;  
+    box-shadow: 2px 2px 2px 2px; 
+}
+.innercelebrity-closet a{
+    text-decoration: none;
+}
+.inner1{
+    height: 80%;
+    width: 90%;
+    border: 2px solid black;
+    margin-left: 5%;
+    margin-top: 4%;
+}
+.inner1 img{
+height: 100%;
+width: 100%;
+}
+/* celebrity-closet(ended) */
+#themes .outerthemestext {
+    height: 10vh;
+    width: 100%;
+}#themes .outerthemestext p{
+    font-size: 40px;
+    color: black;
+    margin-left: 5%;
+}
+#themes .outerthemestext p:hover{
+    text-decoration: underline;
+}
+.outerthemestext2{
+    height: 10vh;
+    width: 100%;
+}
+.outerthemestext2 p{
+    font-size: 30px;
+    color: black;
+    margin-left: 5%;
+}
+.outerthemes{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    margin-bottom: 10%;
+}
+.innertheme{
+height: 100%;
+    width: 20%;
+    margin-left:5%;
+    border: 2px solid black;  
+    box-shadow: 2px 2px 2px 2px; 
+}
+.inner2{
+    height: 80%;
+    width: 90%;
+    border: 2px solid black;
+    margin-left: 5%;
+    margin-top: 4%;
+}
+.inner2 p{
+    color: black;
+    text-align: center;
+} 
+.inner2 img{
+    height: 100%;
+    width: 100%;
+}
+#Luxe .outerluxetext{
+ height: 10vh;
+    width: 100%;
+}
+#Luxe .outerluxetext p{
+font-size: 40px;
+    color: black;
+    margin-left: 5%;
+}
+.outerluxe{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    margin-bottom: 10%;
+}
+.innerluxe{
+height: 100%;
+    width: 20%;
+    margin-left:5%;
+    border: 2px solid black;  
+    box-shadow: 2px 2px 2px 2px; 
+}
+.inner3{
+    height: 80%;
+    width: 90%;
+    border: 2px solid black;
+    margin-left: 5%;
+    margin-top: 4%;
+}
+.inner3 p{
+    color: black;
+    text-align: center;
+} 
+.inner3 img{
+height: 100%;
+width: 100%;
+}
+/* Perfume section started here */
+#Perfume .outerperfumetext{
+    font-size: 40px;
+    color: black;
+    margin-left: 5%;
+}
+.outerperfume{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    margin-bottom: 10%;
+}
+.innerperfume{
+    height: 100%;
+    width: 20%;
+    margin-left:5%;
+    border: 2px solid black;  
+    box-shadow: 2px 2px 2px 2px;
+}
+.inner4{
+     height: 80%;
+    width: 90%;
+    border: 2px solid black;
+    margin-left: 5%;
+    margin-top: 4%;   
+}
+.inner4 img{
+    height: 100%;
+    width: 100%;
+}
+.inner4 p{
+    color: black;
+    text-align: center;
+}
+/* Perfume section ended here */
+
+
+/* About section started here  */
+#Aboutus .Aboutusouter{
+    width: 100%;
+    height: 100%;
+}
+#Aboutus .Aboutusoutertext {
+    height: 10vh;
+    width: 100%;
+    margin-left: 25%;
+}
+#Aboutus .Aboutusoutertext h1{
+    font-size: 50px;
+}
+#Aboutus .Aboutusinner{
+    height: 90vh;
+    width: 50%;
+    margin-left: 25%;
+}
+#Aboutus .Aboutusinner .Aboutusinnertext p{
+    font-size: 30px;
+}
+/* About section ended here */
+/* Contact section started here */
+#contact .contactouter{
+    height: 100%;
+    width: 100%;
+}
+#contact .contactoutertext{
+    height: 10vh;
+    width: 100%;
+    margin-left: 25%;
+    margin-bottom: 2%;
+}
+#contact .contactoutertext h1{
+    font-size: 50px;
+}
+#contact .contactinner{
+    height: 90vh;
+    width: 50%;
+    margin-left: 25%;
+}
+#contact .contactinner h3{
+    font-size:25px;
+    text-align: center;
+    margin-bottom: 2%;
+}
+#contact .contactinner p{
+    font-size: 25px;
+    text-align: center;
+    margin-bottom: 2%;
+}
+/* contact section ended here  */
+/* Button for all the products started */
+.button{
+    margin-top: 50px;
+    font-size: 15px;
+    color: white;
+    background-color: black;
+    height: 35px;
+    width: 325px;
+    margin-left: 20px;
+}
+.button:hover{
+    background-color: grey;
+    text-decoration: overline;
+}
+/* Button for all the products ended  */
+/* Responsive */
+@media screen and (max-width: 360px) {
+    .mynav1 .mynav2, .mynav3 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .mynav2left, .mynav2right {
+        padding: 10px;
+    }
+}
+.cart .cartoutertext{
+
+}
